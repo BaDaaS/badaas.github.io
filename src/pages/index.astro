@@ -123,20 +123,15 @@ const services = [
   </Fragment>
 
   <!-- Hero Section: left-aligned with mission block on the right -->
-  <section
-    class="relative flex min-h-screen flex-col justify-center overflow-hidden px-5 pt-24 pb-12 md:px-16"
-  >
+  <section class="relative flex min-h-screen flex-col justify-center overflow-hidden px-5 pt-24 pb-12 md:px-16">
     <MathWatermark />
 
     <!-- Mission block (right side, desktop only) -->
     <div
       class="absolute top-0 right-0 hidden h-full w-[38%] items-center justify-center lg:flex"
       style="background: var(--color-accent-secondary); opacity: 0.07"
-    >
-    </div>
-    <div
-      class="absolute top-0 right-0 z-10 hidden h-full w-[38%] items-center px-12 lg:flex"
-    >
+    ></div>
+    <div class="absolute top-0 right-0 z-10 hidden h-full w-[38%] items-center px-12 lg:flex">
       <div class="max-w-md">
         <div class="accent-bar-secondary mb-6"></div>
         <p class="font-display text-accent text-3xl leading-tight xl:text-4xl">
@@ -156,13 +151,8 @@ const services = [
     <div class="relative z-10 max-w-4xl lg:max-w-[55%]">
       <div class="accent-bar mb-8"></div>
       <div class="mb-8 flex items-center gap-8">
-        <div
-          class="logo-mask relative h-[120px] w-[120px] shrink-0 md:h-[160px] md:w-[160px]"
-        >
-        </div>
-        <h1
-          class="font-display text-accent m-0 text-5xl leading-none tracking-tight md:text-[6rem]"
-        >
+        <div class="logo-mask relative h-[120px] w-[120px] shrink-0 md:h-[160px] md:w-[160px]"></div>
+        <h1 class="font-display text-accent m-0 text-5xl leading-none tracking-tight md:text-[6rem]">
           <Logo />
         </h1>
       </div>
@@ -174,9 +164,7 @@ const services = [
         A group of mathematicians turned engineers, based in Belgium, Europe,
         with broad interests in applied mathematics.
       </p>
-      <p
-        class="text-text-muted mb-10 max-w-[540px] text-sm leading-relaxed opacity-70 lg:hidden"
-      >
+      <p class="text-text-muted mb-10 max-w-[540px] text-sm leading-relaxed opacity-70 lg:hidden">
         We specialise in applied cryptography, formal verification, and AI
         tooling. From zero-knowledge proof systems to post-quantum cryptography,
         from machine-checked proofs in Lean 4 to open-source infrastructure, we
@@ -198,24 +186,22 @@ const services = [
         </div>
       </div>
       <div class="max-w-4xl">
-        {
-          services.map(s => (
-            <div class="service-strip">
-              <span class="font-display text-accent-secondary text-2xl">
-                {s.num}
-              </span>
-              <h3 class="font-display text-accent m-0 hidden text-2xl md:block">
+        {services.map(s => (
+          <div class="service-strip">
+            <span class="font-display text-accent-secondary text-2xl">
+              {s.num}
+            </span>
+            <h3 class="font-display text-accent m-0 hidden text-2xl md:block">
+              {s.title}
+            </h3>
+            <div>
+              <h3 class="font-display text-accent m-0 mb-2 text-2xl md:hidden">
                 {s.title}
               </h3>
-              <div>
-                <h3 class="font-display text-accent m-0 mb-2 text-2xl md:hidden">
-                  {s.title}
-                </h3>
-                <p class="text-text-muted m-0 text-sm" set:html={s.desc} />
-              </div>
+              <p class="text-text-muted m-0 text-sm" set:html={s.desc} />
             </div>
-          ))
-        }
+          </div>
+        ))}
         <div class="border-border border-t"></div>
       </div>
     </div>
@@ -236,10 +222,9 @@ const services = [
 
       <div class="max-w-4xl">
         <div class="border-border flex items-center gap-4 border-t py-4">
-          <span
-            class="border-accent text-accent border px-3 py-1 text-xs font-medium tracking-widest uppercase"
-            >Core Contributions</span
-          >
+          <span class="border-accent text-accent border px-3 py-1 text-xs font-medium tracking-widest uppercase">
+            Core Contributions
+          </span>
         </div>
         <a
           href="https://github.com/MinaProtocol/mina"
@@ -249,21 +234,17 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Mina Protocol
               </h4>
               <p class="text-text-muted m-0 mt-1 text-xs">2023 - 2026</p>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >OCaml</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >ZK Proofs</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  OCaml
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  ZK Proofs
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -277,21 +258,17 @@ const services = [
         <div class="border-border group border-t py-8">
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Mina Rust
               </h4>
               <p class="text-text-muted m-0 mt-1 text-xs">2025 - 2026</p>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Rust</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >P2P</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Rust
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  P2P
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -302,14 +279,18 @@ const services = [
                 href="https://o1-labs.github.io/mina-rust/"
                 class="text-accent ml-1 text-xs"
                 target="_blank"
-                rel="noopener noreferrer">Docs</a
+                rel="noopener noreferrer"
               >
+                Docs
+              </a>
               <a
                 href="https://github.com/o1-labs/mina-rust"
                 class="text-accent ml-1 text-xs"
                 target="_blank"
-                rel="noopener noreferrer">GitHub</a
+                rel="noopener noreferrer"
               >
+                GitHub
+              </a>
             </p>
           </div>
         </div>
@@ -322,21 +303,17 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Octez
               </h4>
               <p class="text-text-muted m-0 mt-1 text-xs">2020 - 2023</p>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >OCaml</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Protocol</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  OCaml
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Protocol
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -355,21 +332,17 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 ocaml-bls12-381
               </h4>
               <p class="text-text-muted m-0 mt-1 text-xs">2020 - 2023</p>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >OCaml</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Elliptic Curves</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  OCaml
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Elliptic Curves
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -388,21 +361,17 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Plompiler
               </h4>
               <p class="text-text-muted m-0 mt-1 text-xs">2021 - 2023</p>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >OCaml</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >ZK Circuits</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  OCaml
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  ZK Circuits
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -418,13 +387,12 @@ const services = [
 
       <div class="mt-12 max-w-4xl">
         <div class="border-border flex items-center gap-4 border-t py-4">
-          <span
-            class="border-accent-secondary text-accent-secondary border px-3 py-1 text-xs font-medium tracking-widest uppercase"
-            >Tools & Experiments</span
-          >
-          <span class="text-text-muted text-xs"
-            >Side projects and prototypes</span
-          >
+          <span class="border-accent-secondary text-accent-secondary border px-3 py-1 text-xs font-medium tracking-widest uppercase">
+            Tools & Experiments
+          </span>
+          <span class="text-text-muted text-xs">
+            Side projects and prototypes
+          </span>
         </div>
         <a
           href="https://github.com/o1-labs/mina-explorer"
@@ -434,25 +402,20 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Mina Explorer
               </h4>
               <p class="text-text-muted m-0 mt-1 text-xs">2026</p>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Explorer</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Web</span
-                >
-                <span
-                  class="bg-text-muted/10 text-text-muted px-2 py-0.5 text-xs"
-                  >Maintained by o1Labs</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Explorer
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Web
+                </span>
+                <span class="bg-text-muted/10 text-text-muted px-2 py-0.5 text-xs">
+                  Maintained by o1Labs
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -469,10 +432,9 @@ const services = [
       <!-- Education -->
       <div class="mt-12 max-w-4xl">
         <div class="border-border flex items-center gap-4 border-t py-4">
-          <span
-            class="border-accent text-accent border px-3 py-1 text-xs font-medium tracking-widest uppercase"
-            >Education</span
-          >
+          <span class="border-accent text-accent border px-3 py-1 text-xs font-medium tracking-widest uppercase">
+            Education
+          </span>
           <span class="text-text-muted text-xs">Free learning resources</span>
         </div>
         <a
@@ -483,24 +445,19 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Cryptography Academy
               </h4>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Courses</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Free</span
-                >
-                <span
-                  class="bg-accent/10 text-accent px-2 py-0.5 text-xs font-medium"
-                  >Active</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Courses
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Free
+                </span>
+                <span class="bg-accent/10 text-accent px-2 py-0.5 text-xs font-medium">
+                  Active
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -518,28 +475,22 @@ const services = [
         >
           <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
             <div class="shrink-0 md:w-48">
-              <h4
-                class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl"
-              >
+              <h4 class="font-display text-accent group-hover:text-accent-secondary m-0 text-2xl transition-colors md:text-3xl">
                 Papyrus
               </h4>
               <div class="mt-2 flex flex-wrap gap-2">
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >Python</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >LLM</span
-                >
-                <span
-                  class="border-accent/30 text-accent border px-2 py-0.5 text-xs"
-                  >GPU</span
-                >
-                <span
-                  class="bg-accent/10 text-accent px-2 py-0.5 text-xs font-medium"
-                  >Active</span
-                >
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  Python
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  LLM
+                </span>
+                <span class="border-accent/30 text-accent border px-2 py-0.5 text-xs">
+                  GPU
+                </span>
+                <span class="bg-accent/10 text-accent px-2 py-0.5 text-xs font-medium">
+                  Active
+                </span>
               </div>
             </div>
             <p class="text-text-muted m-0 text-sm leading-relaxed">
@@ -557,51 +508,46 @@ const services = [
   </section>
 
   <!-- Recent Blog Posts -->
-  {
-    recentPosts.length > 0 && (
-      <section
-        id="blog"
-        class="max-w-container mx-auto px-5 py-16 md:px-16 md:py-24"
-      >
-        <div class="mb-12 flex items-end gap-6">
-          <span class="section-number">03</span>
-          <div>
-            <div class="accent-bar-secondary mb-4" />
-            <h2 class="font-display text-accent m-0 text-3xl md:text-4xl">
-              Latest Posts
-            </h2>
+  {recentPosts.length > 0 && (
+    <section
+      id="blog"
+      class="max-w-container mx-auto px-5 py-16 md:px-16 md:py-24"
+    >
+      <div class="mb-12 flex items-end gap-6">
+        <span class="section-number">03</span>
+        <div>
+          <div class="accent-bar-secondary mb-4" />
+          <h2 class="font-display text-accent m-0 text-3xl md:text-4xl">
+            Latest Posts
+          </h2>
+        </div>
+      </div>
+      <div class="max-w-content">
+        {recentPosts.map(post => (
+          <div class="border-accent/20 mb-6 border-l-3 py-6 pl-6">
+            <h3 class="font-display mb-2.5 text-2xl">
+              <a href={`/blog/${post.id}`} class="text-accent hover:opacity-80">
+                {post.data.title}
+              </a>
+            </h3>
+            <p class="text-text-muted mb-2.5 text-sm">
+              {post.data.pubDate.toLocaleDateString("en-US", {
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+              })}
+            </p>
+            <p class="text-text">{post.data.description}</p>
           </div>
-        </div>
-        <div class="max-w-content">
-          {recentPosts.map(post => (
-            <div class="border-accent/20 mb-6 border-l-3 py-6 pl-6">
-              <h3 class="font-display mb-2.5 text-2xl">
-                <a
-                  href={`/blog/${post.id}`}
-                  class="text-accent hover:opacity-80"
-                >
-                  {post.data.title}
-                </a>
-              </h3>
-              <p class="text-text-muted mb-2.5 text-sm">
-                {post.data.pubDate.toLocaleDateString("en-US", {
-                  year: "numeric",
-                  month: "long",
-                  day: "numeric",
-                })}
-              </p>
-              <p class="text-text">{post.data.description}</p>
-            </div>
-          ))}
-        </div>
-        <p class="mt-10">
-          <a href="/blog" class="btn-secondary">
-            View all posts
-          </a>
-        </p>
-      </section>
-    )
-  }
+        ))}
+      </div>
+      <p class="mt-10">
+        <a href="/blog" class="btn-secondary">
+          View all posts
+        </a>
+      </p>
+    </section>
+  )}
 
   <!-- Where to find us soon -->
   <section id="events" class="bg-bg-secondary px-5 py-16 md:px-16 md:py-24">
@@ -703,13 +649,9 @@ const services = [
         </h3>
         <div class="max-w-4xl opacity-60">
           <div class="border-border border-t py-6">
-            <div
-              class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12"
-            >
+            <div class="flex flex-col gap-4 md:flex-row md:items-start md:gap-12">
               <div class="shrink-0 md:w-48">
-                <h4
-                  class="font-display text-text-muted m-0 text-xl md:text-2xl"
-                >
+                <h4 class="font-display text-text-muted m-0 text-xl md:text-2xl">
                   <a
                     href="https://ethcc.io"
                     target="_blank"
@@ -776,23 +718,31 @@ const services = [
               href="https://www.b2c2.com"
               class="text-accent hover:text-accent-secondary"
               target="_blank"
-              rel="noopener noreferrer">B2C2</a
-            >, a leading institutional digital asset market maker. He then spent
+              rel="noopener noreferrer"
+            >
+              B2C2
+            </a>
+            , a leading institutional digital asset market maker. He then spent
             several years as a core contributor to zero-knowledge proof systems
             at
             <a
               href="https://minaprotocol.com"
               class="text-accent hover:text-accent-secondary"
               target="_blank"
-              rel="noopener noreferrer">o1Labs</a
+              rel="noopener noreferrer"
             >
+              o1Labs
+            </a>
             (Mina Protocol) and on protocol-level cryptographic engineering at
             <a
               href="https://www.nomadic-labs.com"
               class="text-accent hover:text-accent-secondary"
               target="_blank"
-              rel="noopener noreferrer">Nomadic Labs</a
-            > (Tezos).
+              rel="noopener noreferrer"
+            >
+              Nomadic Labs
+            </a>{" "}
+            (Tezos).
           </p>
           <p class="text-text-muted m-0 text-sm leading-relaxed">
             He studied mathematics with a minor in computer science and physics
@@ -801,14 +751,19 @@ const services = [
               href="https://web.umons.ac.be"
               class="text-accent hover:text-accent-secondary"
               target="_blank"
-              rel="noopener noreferrer">UMONS</a
-            >, and completed his master thesis at
+              rel="noopener noreferrer"
+            >
+              UMONS
+            </a>
+            , and completed his master thesis at
             <a
               href="https://www.inria.fr"
               class="text-accent hover:text-accent-secondary"
               target="_blank"
-              rel="noopener noreferrer">INRIA</a
+              rel="noopener noreferrer"
             >
+              INRIA
+            </a>
             under the supervision of Francois Pottier in the Gallium team.
           </p>
         </div>
