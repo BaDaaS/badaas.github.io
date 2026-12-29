@@ -31,19 +31,17 @@ const sortedTags = [...tagCounts.entries()].sort((a, b) =>
       </a>
     </p>
 
-    {
-      sortedTags.length === 0 ? (
-        <p>No tags yet.</p>
-      ) : (
-        <div class="flex flex-wrap gap-3">
-          {sortedTags.map(([tag, count]) => (
-            <a href={`/blog/tags/${tag}`} class="tag-badge text-sm">
-              {tag}
-              <span class="tag-count">{count}</span>
-            </a>
-          ))}
-        </div>
-      )
-    }
+    {sortedTags.length === 0 ? (
+      <p>No tags yet.</p>
+    ) : (
+      <div class="flex flex-wrap gap-3">
+        {sortedTags.map(([tag, count]) => (
+          <a href={`/blog/tags/${tag}`} class="tag-badge text-sm">
+            {tag}
+            <span class="tag-count">{count}</span>
+          </a>
+        ))}
+      </div>
+    )}
   </section>
 </BaseLayout>

@@ -81,16 +81,12 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
       property="og:image:alt"
       content="BaDaaS - Applied mathematics and cryptography"
     />
-    {
-      articleDate && (
-        <meta property="article:published_time" content={articleDate} />
-      )
-    }
-    {
-      articleAuthor && (
-        <meta property="article:author" content={articleAuthor} />
-      )
-    }
+    {articleDate && (
+      <meta property="article:published_time" content={articleDate} />
+    )}
+    {articleAuthor && (
+      <meta property="article:author" content={articleAuthor} />
+    )}
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -133,41 +129,51 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
       style="border-color: var(--color-border)"
     >
       <div class="flex items-center justify-between px-5 py-4 md:px-10 md:py-5">
-        <a href="/" class="font-display text-2xl font-bold"><Logo /></a>
+        <a href="/" class="font-display text-2xl font-bold">
+          <Logo />
+        </a>
 
         <!-- Desktop nav -->
         <div class="hidden items-center gap-8 md:flex">
           <a
             href="/#services"
             class="text-text-muted hover:text-accent text-sm transition-colors"
-            class:list={{ active: currentPath === "/" }}>What we do</a
+            class:list={{ active: currentPath === "/" }}
           >
+            What we do
+          </a>
           <a
             href="/#projects"
             class="text-text-muted hover:text-accent text-sm transition-colors"
-            >Open Source</a
           >
+            Open Source
+          </a>
           <a
             href="/#events"
             class="text-text-muted hover:text-accent text-sm transition-colors"
-            >Events</a
           >
+            Events
+          </a>
           <a
             href="/#team"
             class="text-text-muted hover:text-accent text-sm transition-colors"
-            >Team</a
           >
+            Team
+          </a>
           <a
             href="/blog"
             class="text-text-muted hover:text-accent text-sm transition-colors"
-            class:list={{ active: currentPath.startsWith("/blog") }}>Blog</a
+            class:list={{ active: currentPath.startsWith("/blog") }}
           >
+            Blog
+          </a>
           <a
             href="/careers"
             class="text-text-muted hover:text-accent text-sm transition-colors"
             class:list={{ active: currentPath.startsWith("/careers") }}
-            >Careers</a
           >
+            Careers
+          </a>
           <ThemeSelector />
         </div>
 
@@ -219,33 +225,39 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
           <a
             href="/#services"
             class="text-text-muted hover:text-accent hover:bg-accent/5 py-3 text-sm transition-colors"
-            >What we do</a
           >
+            What we do
+          </a>
           <a
             href="/#projects"
             class="text-text-muted hover:text-accent hover:bg-accent/5 py-3 text-sm transition-colors"
-            >Open Source</a
           >
+            Open Source
+          </a>
           <a
             href="/#events"
             class="text-text-muted hover:text-accent hover:bg-accent/5 py-3 text-sm transition-colors"
-            >Events</a
           >
+            Events
+          </a>
           <a
             href="/#team"
             class="text-text-muted hover:text-accent hover:bg-accent/5 py-3 text-sm transition-colors"
-            >Team</a
           >
+            Team
+          </a>
           <a
             href="/blog"
             class="text-text-muted hover:text-accent hover:bg-accent/5 py-3 text-sm transition-colors"
-            >Blog</a
           >
+            Blog
+          </a>
           <a
             href="/careers"
             class="text-text-muted hover:text-accent hover:bg-accent/5 py-3 text-sm transition-colors"
-            >Careers</a
           >
+            Careers
+          </a>
         </div>
       </div>
     </nav>
@@ -281,12 +293,12 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
       class="bg-bg-secondary border-t-2 border-dashed px-5 pt-16 pb-8"
       style="border-color: var(--color-border)"
     >
-      <div
-        class="max-w-container mx-auto grid grid-cols-1 gap-10 md:grid-cols-[1fr_2fr] md:gap-16"
-      >
+      <div class="max-w-container mx-auto grid grid-cols-1 gap-10 md:grid-cols-[1fr_2fr] md:gap-16">
         <div class="flex flex-col gap-4">
           <div class="accent-bar mb-2"></div>
-          <a href="/" class="font-display text-2xl font-bold"><Logo /></a>
+          <a href="/" class="font-display text-2xl font-bold">
+            <Logo />
+          </a>
           <p class="text-text-muted max-w-[280px] text-sm">
             We use abstract mathematics to build concrete applications.
           </p>
@@ -327,18 +339,21 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
             <a
               href="/#services"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Research</a
             >
+              Research
+            </a>
             <a
               href="/#services"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Engineering</a
             >
+              Engineering
+            </a>
             <a
               href="/#services"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Security</a
             >
+              Security
+            </a>
           </div>
 
           <div class="flex flex-col gap-2.5">
@@ -348,22 +363,25 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
               target="_blank"
               rel="noopener noreferrer"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >LeakIX</a
             >
+              LeakIX
+            </a>
             <a
               href="https://cryptography.academy"
               target="_blank"
               rel="noopener noreferrer"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Cryptography Academy</a
             >
+              Cryptography Academy
+            </a>
             <a
               href="https://papyrus.badaas.eu"
               target="_blank"
               rel="noopener noreferrer"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Papyrus</a
             >
+              Papyrus
+            </a>
           </div>
 
           <div class="flex flex-col gap-2.5">
@@ -371,23 +389,27 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
             <a
               href="/blog"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Blog</a
             >
+              Blog
+            </a>
             <a
               href="/rss.xml"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >RSS</a
             >
+              RSS
+            </a>
             <a
               href="/#projects"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Open Source</a
             >
+              Open Source
+            </a>
             <a
               href="/careers"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >Careers</a
             >
+              Careers
+            </a>
           </div>
 
           <div class="flex flex-col gap-2.5">
@@ -395,8 +417,9 @@ const canonicalURL = new URL(Astro.url.pathname, "https://badaas.be");
             <a
               href="mailto:contact@badaas.be"
               class="text-text-muted hover:text-accent text-sm transition-colors"
-              >contact@badaas.be</a
             >
+              contact@badaas.be
+            </a>
             <p class="text-text-muted text-sm">Belgium</p>
           </div>
         </div>

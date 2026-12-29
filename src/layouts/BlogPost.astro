@@ -79,27 +79,23 @@ const jsonLd = JSON.stringify({
           {updatedDate && <span> (Updated: {formatDate(updatedDate)})</span>}
         </time>
         <span class="mx-2">|</span>
-        {
-          authorUrl ? (
-            <a href={authorUrl} target="_blank" rel="noopener noreferrer">
-              {author}
-            </a>
-          ) : (
-            <span>{author}</span>
-          )
-        }
+        {authorUrl ? (
+          <a href={authorUrl} target="_blank" rel="noopener noreferrer">
+            {author}
+          </a>
+        ) : (
+          <span>{author}</span>
+        )}
       </div>
-      {
-        tags.length > 0 && (
-          <div class="mb-10 flex flex-wrap gap-2">
-            {tags.map(tag => (
-              <a href={`/blog/tags/${tag}`} class="tag-badge-sm">
-                {tag}
-              </a>
-            ))}
-          </div>
-        )
-      }
+      {tags.length > 0 && (
+        <div class="mb-10 flex flex-wrap gap-2">
+          {tags.map(tag => (
+            <a href={`/blog/tags/${tag}`} class="tag-badge-sm">
+              {tag}
+            </a>
+          ))}
+        </div>
+      )}
       <slot />
     </article>
   </div>

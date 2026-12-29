@@ -15,7 +15,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: "npm"
@@ -38,7 +38,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: "24"
           cache: "npm"
@@ -49,7 +49,10 @@ jobs:
       - name: Build
         run: make build
 
+      # Soft fail: external sites go down or block bots, which must not
+      # block a merge. Dead links still show as error annotations.
       - name: Check links
+        continue-on-error: true
         run: make check-links
 
       - name: Upload artifact
