@@ -49,7 +49,10 @@ jobs:
       - name: Build
         run: make build
 
+      # Soft fail: external sites go down or block bots, which must not
+      # block a merge. Dead links still show as error annotations.
       - name: Check links
+        continue-on-error: true
         run: make check-links
 
       - name: Upload artifact
